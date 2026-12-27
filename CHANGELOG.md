@@ -20,7 +20,15 @@ If you landed here from a release link and have not read the tree:
 
 ## [Unreleased]
 
-[Unreleased]: https://github.com/StormByte-Suite/StormByte-Crypto/compare/3.1.0...HEAD
+[Unreleased]: https://github.com/StormByte-Suite/StormByte-Crypto/compare/3.1.1...HEAD
+
+## [3.1.1] - 2026-12-27
+
+### Changed
+
+- Removed C++26 module search in cmake
+
+[3.1.1]: https://github.com/StormByte-Suite/StormByte-Crypto/compare/3.1.0...3.1.1
 
 ## [3.1.0] - 2026-11-10
 
